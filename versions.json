@@ -1,5 +1,6 @@
 {
   "latest": "https://raw.githubusercontent.com/PlaceOS/rest-api/master/OPENAPI_DOC.yml",
+  "placeos-2.2612.3": "https://raw.githubusercontent.com/PlaceOS/rest-api/707169cfc24b1dc81a13e04aba5af7bd03f970f4/OPENAPI_DOC.yml",
   "placeos-2.2612.2": "https://raw.githubusercontent.com/PlaceOS/rest-api/b14f1ebff2832aade1788117e776c442505dd777/OPENAPI_DOC.yml",
   "placeos-2.2611.10": "https://raw.githubusercontent.com/PlaceOS/rest-api/6900f9728bce83a1b4b14b913f3d6cf4e257c089/OPENAPI_DOC.yml",
   "placeos-2.2611.9": "https://raw.githubusercontent.com/PlaceOS/rest-api/6900f9728bce83a1b4b14b913f3d6cf4e257c089/OPENAPI_DOC.yml",
